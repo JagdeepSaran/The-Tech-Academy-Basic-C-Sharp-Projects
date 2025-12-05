@@ -1,0 +1,8 @@
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\bin\Debug\myConsoleProject.cs.exe.config
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\bin\Debug\myConsoleProject.cs.exe
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\bin\Debug\myConsoleProject.cs.pdb
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\obj\Debug\myConsoleProject.cs.csproj.AssemblyReference.cache
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\obj\Debug\myConsoleProject.cs.csproj.CoreCompileInputs.cache
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\obj\Debug\myConsoleProject.cs.exe
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\obj\Debug\myConsoleProject.cs.pdb
+C:\Desktop\Basic_C#_Programs\myConsoleProject\myConsoleProject.cs\obj\Debug\myConsoleProject.cs.exe.config
